@@ -44,7 +44,7 @@ classifiers = [
 graal = 'graal.bin.graal:main'
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = "^3.11"
 
 lizard = "^1.16.6"
 pylint = ">=1.8.4"
