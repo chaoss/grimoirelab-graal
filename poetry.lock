@@ -789,14 +789,14 @@ pyflakes = ">=4.1.0,<4.2.0"
 
 [[package]]
 name = "grimoirelab-toolkit"
-version = "1.3.0rc1"
+version = "1.3.0"
 description = "Toolkit of common functions used across GrimoireLab"
 optional = false
 python-versions = "<4.0,>=3.11"
 groups = ["main"]
 files = [
-    {file = "grimoirelab_toolkit-1.3.0rc1-py3-none-any.whl", hash = "sha256:13908ecd1c329a91025c77e7d787f7aadf54df606967d8248bda35418d201dd4"},
-    {file = "grimoirelab_toolkit-1.3.0rc1.tar.gz", hash = "sha256:d3d09f23a07411dff670307bec49badb55a5d28091a1e1e509d8f8336460ffe8"},
+    {file = "grimoirelab_toolkit-1.3.0-py3-none-any.whl", hash = "sha256:6f8b0e2e348dbe4cd2a459636c690f75500741e359f79ee1cde23be799b48653"},
+    {file = "grimoirelab_toolkit-1.3.0.tar.gz", hash = "sha256:88caab36995c526933c25d2446c026eda6ae0109edda9c43aaa006a6ce8c3ea7"},
 ]
 
 [package.dependencies]
@@ -1042,14 +1042,14 @@ re2 = ["google-re2 (>=1.1)"]
 
 [[package]]
 name = "perceval"
-version = "1.7.0rc3"
+version = "1.7.0"
 description = "Send Sir Perceval on a quest to fetch and gather data from software repositories."
 optional = false
 python-versions = "<4.0,>=3.11"
 groups = ["main"]
 files = [
-    {file = "perceval-1.7.0rc3-py3-none-any.whl", hash = "sha256:49413c2a9a2d3fd0c6f0355449e537019bc9e7abc1aef437cc39c57627813909"},
-    {file = "perceval-1.7.0rc3.tar.gz", hash = "sha256:ed4bd6507d901a86d2989d73746e7d8013bc0e61169df87b76668bfd43b5d4d5"},
+    {file = "perceval-1.7.0-py3-none-any.whl", hash = "sha256:4fa9bdf5c6d06682fe58ea327a532cc796ec163ce7e44a90d7a1ecba2d216f7b"},
+    {file = "perceval-1.7.0.tar.gz", hash = "sha256:31fde2d75ee59b4b41592fc380d1fafe9bf4b3722adac1ddf19d861817866f2f"},
 ]
 
 [package.dependencies]
